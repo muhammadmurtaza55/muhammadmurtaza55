@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" />
+  <img src="./WhatsApp%20Image%202026-12-06%20at%2011.47.54%20PM.jpeg" width="100%" />
 </p>
 👋 Hi, I’m Muhammad Murtaza
 
